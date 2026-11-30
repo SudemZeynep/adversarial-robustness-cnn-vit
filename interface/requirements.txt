@@ -1,0 +1,6 @@
+torch
+torchvision
+timm
+gradio>=5
+numpy
+pillow
